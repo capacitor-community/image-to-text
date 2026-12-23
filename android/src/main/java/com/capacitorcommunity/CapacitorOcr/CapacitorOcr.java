@@ -6,15 +6,15 @@ import android.graphics.Matrix;
 import android.net.Uri;
 import android.provider.MediaStore;
 import android.util.Base64;
-import com.getcapacitor.NativePlugin;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
+import com.getcapacitor.annotation.CapacitorPlugin;
 import com.google.firebase.ml.vision.common.FirebaseVisionImageMetadata;
 import java.io.File;
 import java.io.IOException;
 
-@NativePlugin
+@CapacitorPlugin(name = "CapacitorOcr")
 public class CapacitorOcr extends Plugin {
 
     @PluginMethod
